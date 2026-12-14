@@ -2,10 +2,14 @@ version: 2
 
 models:
   - name: repro_142582_src
-    description: "ZD 142582 repro. Plain table read by the other three models."
+    description: "ZD 142582 repro. Plain table read by the other models."
   - name: repro_142582_appends_ts
     description: "ZD 142582 repro. Reads the source through APPENDS(TABLE ..., <timestamp>), like the customer's models."
   - name: repro_142582_appends_null
     description: "ZD 142582 repro. Reads the source through APPENDS(TABLE ..., NULL, NULL)."
+  - name: repro_142582_appends_null_sa_off
+    description: "ZD 142582 repro. Same as repro_142582_appends_null, with static_analysis off."
   - name: repro_142582_direct
     description: "ZD 142582 repro control. Reads the source table directly."
+  - name: repro_142582_direct_sa_off
+    description: "ZD 142582 repro control. Same as repro_142582_direct, with static_analysis off."
