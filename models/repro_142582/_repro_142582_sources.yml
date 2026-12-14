@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: repro_142582_raw
+    description: "ZD 142582 repro. The table built by the repro_142582_src model, declared as a source so a model can read it without a ref."
+    schema: dbt_bteodoro
+    tables:
+      - name: repro_142582_src
